@@ -497,3 +497,77 @@ html[data-theme] .food-dialog-image img.food-dialog-brand {
 @media(max-width:700px) { html[data-theme] .site-brand img.brand-emblem-header { width:39px;height:39px; } }
 @media(max-width:370px) { html[data-theme] .site-brand img.brand-emblem-header { width:36px;height:36px; } }
 @media(max-width:340px) { html[data-theme] .site-brand img.brand-emblem-header { width:32px;height:32px; } }
+
+
+/* Mobile visibility safeguard for the restaurant terms section.
+   Keep this after all theme overrides so the footer cannot collapse or clip it. */
+html body footer.site-footer > section.terms-panel {
+  display:block !important;
+  visibility:visible !important;
+  opacity:1 !important;
+  position:relative !important;
+  inset:auto !important;
+  width:min(calc(100% - 48px),1180px) !important;
+  max-width:1180px !important;
+  height:auto !important;
+  max-height:none !important;
+  overflow:visible !important;
+  clip:auto !important;
+  margin:0 auto !important;
+  padding:28px 0 24px !important;
+  transform:none !important;
+  color:#eee8da !important;
+}
+html body footer.site-footer > section.terms-panel .terms-list {
+  display:grid !important;
+  grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  height:auto !important;
+  max-height:none !important;
+  overflow:visible !important;
+}
+html body footer.site-footer > section.terms-panel .terms-list li {
+  display:grid !important;
+  visibility:visible !important;
+  min-height:58px !important;
+}
+html body footer.site-footer > section.terms-panel .terms-list p {
+  display:block !important;
+  visibility:visible !important;
+  color:#e1e2d8 !important;
+  font-size:12px !important;
+  line-height:1.65 !important;
+}
+html body footer.site-footer > section.terms-panel .terms-heading h2 {
+  display:block !important;
+  visibility:visible !important;
+  color:#f4dfb8 !important;
+}
+@media(max-width:700px) {
+  html body footer.site-footer > section.terms-panel {
+    display:block !important;
+    width:calc(100% - 30px) !important;
+    padding:25px 0 22px !important;
+    margin:0 auto !important;
+  }
+  html body footer.site-footer > section.terms-panel .terms-list {
+    grid-template-columns:minmax(0,1fr) !important;
+    gap:0 !important;
+  }
+  html body footer.site-footer > section.terms-panel .terms-list li {
+    grid-template-columns:34px minmax(0,1fr) !important;
+    min-height:54px !important;
+    padding:10px 0 !important;
+  }
+  html body footer.site-footer > section.terms-panel .terms-list p {
+    font-size:13px !important;
+    line-height:1.6 !important;
+  }
+  html body footer.site-footer > section.terms-panel .terms-heading h2 {
+    font-size:30px !important;
+    line-height:1.15 !important;
+  }
+  html body footer.site-footer > section.terms-panel .terms-reminder {
+    display:block !important;
+    font-size:13px !important;
+  }
+}
