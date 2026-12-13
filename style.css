@@ -1189,3 +1189,159 @@ img{display:block;max-width:100%}
   .site-header .header-social-actions .header-icon { width:25px;height:25px;flex-basis:25px; }
   .site-header .header-social-actions .header-review-button { min-width:56px;min-height:25px;padding-inline:5px;font-size:6.5px; }
 }
+
+/* Readable menu item hierarchy: one-line dish title, separate price/type row. */
+.menu-item {
+  min-width:0;
+}
+.menu-item-open {
+  min-width:0;
+  padding:9px 9px 38px;
+  text-align:left;
+}
+.menu-item-top {
+  display:block;
+  min-width:0;
+}
+.menu-item-name-wrap {
+  display:block;
+  width:100%;
+  min-width:0;
+}
+.menu-item-name-wrap h3 {
+  display:block;
+  width:100%;
+  min-width:0;
+  margin:0;
+  overflow:hidden;
+  white-space:nowrap;
+  text-overflow:ellipsis;
+  overflow-wrap:normal;
+  word-break:normal;
+  font:600 13px/1.25 var(--sans);
+  letter-spacing:-.015em;
+}
+.menu-item-meta {
+  min-width:0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:6px;
+  margin-top:5px;
+  padding-right:27px;
+}
+.menu-item-type {
+  min-width:0;
+  display:flex;
+  align-items:center;
+  overflow:hidden;
+}
+.menu-item-type .food-kind {
+  padding:0;
+  margin:0;
+  font-size:7px;
+  line-height:1.2;
+  white-space:nowrap;
+}
+.menu-item-type .food-dot {
+  width:9px;
+  height:9px;
+  margin:0;
+  flex:0 0 9px;
+}
+.menu-item-meta .menu-price {
+  flex:none;
+  font-size:14px;
+  line-height:1.1;
+}
+.menu-item-telugu {
+  display:block;
+  min-width:0;
+  margin:5px 0 0;
+  padding-right:27px;
+  overflow:hidden;
+  white-space:nowrap;
+  text-overflow:ellipsis;
+  overflow-wrap:normal;
+  font-size:9px;
+  line-height:1.5;
+}
+.menu-item-tags {
+  min-width:0;
+  margin:5px 0 0;
+  padding-right:27px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+}
+@media(max-width:700px) {
+  .menu-item {
+    min-height:88px;
+  }
+  .menu-item-open {
+    min-height:88px;
+    padding:9px 7px 37px;
+  }
+  .menu-item-name-wrap h3 {
+    font-size:clamp(10px,2.9vw,11.5px);
+    line-height:1.25;
+    letter-spacing:-.025em;
+  }
+  .menu-item-meta {
+    margin-top:4px;
+    padding-right:25px;
+    gap:4px;
+  }
+  .menu-item-type .food-kind {
+    font-size:6.5px;
+  }
+  .menu-item-meta .menu-price {
+    font-size:12px;
+  }
+  .menu-item-telugu {
+    margin-top:4px;
+    padding-right:25px;
+    font-size:8px;
+    line-height:1.5;
+  }
+  .menu-item-tags {
+    margin-top:4px;
+    padding-right:25px;
+    gap:3px;
+  }
+  .add-to-cart {
+    width:25px;
+    height:25px;
+    right:5px;
+    bottom:5px;
+    font-size:18px;
+  }
+}
+@media(max-width:370px) {
+  .menu-item {
+    min-height:86px;
+  }
+  .menu-item-open {
+    min-height:86px;
+    padding:8px 6px 35px;
+  }
+  .menu-item-name-wrap h3 {
+    font-size:10px;
+  }
+  .menu-item-meta {
+    padding-right:24px;
+  }
+  .menu-item-meta .menu-price {
+    font-size:11px;
+  }
+  .menu-item-telugu {
+    padding-right:24px;
+    font-size:7.5px;
+  }
+  .menu-item-type .food-kind {
+    font-size:6px;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .menu-item { transition:none; }
+}
