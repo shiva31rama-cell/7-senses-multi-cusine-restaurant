@@ -1363,3 +1363,104 @@ img{display:block;max-width:100%}
   top:auto;
   transform:none;
 }
+
+
+/* Restaurant terms and conditions */
+.terms-panel {
+  width:min(100% - 48px,1180px);
+  margin:0 auto;
+  padding:28px 0 24px;
+  border-top:1px solid rgba(255,255,255,.13);
+  color:#eee8da;
+}
+.terms-heading { margin:0 0 19px; }
+.terms-heading .eyebrow {
+  margin:0 0 5px;
+  color:#d7b979;
+  font-size:8px;
+  font-weight:800;
+  letter-spacing:.18em;
+}
+.terms-heading h2 {
+  margin:0;
+  color:#f4dfb8;
+  font:600 clamp(27px,3.2vw,36px)/1.1 var(--serif);
+  text-transform:uppercase;
+  text-decoration:underline;
+  text-decoration-color:#bd7655;
+  text-decoration-thickness:2px;
+  text-underline-offset:6px;
+}
+.terms-heading>p:last-child {
+  margin:11px 0 0;
+  color:#c5cbbd;
+  font-size:11px;
+  line-height:1.6;
+}
+.terms-list {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0 30px;
+  margin:0;
+  padding:0;
+  list-style:none;
+  counter-reset:terms;
+}
+.terms-list li {
+  display:grid;
+  grid-template-columns:34px minmax(0,1fr);
+  align-items:center;
+  gap:11px;
+  min-height:58px;
+  padding:9px 0;
+  border-bottom:1px solid rgba(255,255,255,.09);
+}
+.terms-icon {
+  display:grid;
+  place-items:center;
+  width:30px;
+  height:30px;
+  border:1px solid rgba(215,185,121,.55);
+  border-radius:50%;
+  color:#e1a078;
+  font-size:17px;
+  font-weight:700;
+}
+.terms-list p {
+  margin:0;
+  color:#e1e2d8;
+  font-size:12px;
+  line-height:1.65;
+}
+.terms-reminder {
+  margin:16px 0 0;
+  padding:12px 15px;
+  border-left:3px solid #d7b979;
+  background:rgba(255,255,255,.055);
+  color:#f4dfb8;
+  font-size:12px;
+  font-weight:700;
+  line-height:1.6;
+}
+.review-page .terms-panel {
+  width:min(100% - 36px,680px);
+  margin:22px auto 0;
+  padding:23px 22px;
+  border:1px solid rgba(137,105,67,.2);
+  border-radius:14px;
+  background:rgba(255,253,246,.94);
+  color:#4d3026;
+  box-shadow:0 10px 30px rgba(46,35,22,.07);
+}
+.review-page .terms-heading h2 { color:#9b4b35; }
+.review-page .terms-heading>p:last-child,
+.review-page .terms-list p { color:#56382e; }
+.review-page .terms-list li { border-bottom-color:rgba(120,82,55,.12); }
+.review-page .terms-reminder { background:#f3eadb;color:#71422f; }
+@media(max-width:700px) {
+  .terms-panel { width:calc(100% - 34px);padding:24px 0 20px; }
+  .terms-list { grid-template-columns:1fr; }
+  .terms-list li { min-height:52px; }
+  .terms-list p { font-size:12px; }
+  .review-page .terms-panel { width:calc(100% - 30px);padding:20px 16px; }
+}
