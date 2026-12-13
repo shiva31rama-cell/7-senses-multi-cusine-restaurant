@@ -999,3 +999,46 @@ img{display:block;max-width:100%}
 @media(prefers-reduced-motion:reduce) {
   .header-review-button { transition:none; }
 }
+
+/* Keep the Google Review CTA inline with Instagram, WhatsApp and Call. */
+.header-social-actions {
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:center;
+  flex:none;
+  gap:7px;
+  white-space:nowrap;
+}
+.header-social-actions .header-review-button {
+  width:auto;
+  min-width:96px;
+  min-height:35px;
+  padding:0 11px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  flex:none;
+}
+.review-label-compact { display:none; }
+@media(max-width:700px) {
+  .header-social-actions { gap:4px; }
+  .header-social-actions .header-review-button {
+    min-width:67px;
+    min-height:29px;
+    padding:0 7px;
+    font-size:7.5px;
+  }
+  .review-label-full { display:none; }
+  .review-label-compact { display:inline; }
+}
+@media(max-width:370px) {
+  .header-social-actions { gap:3px; }
+  .header-social-actions .header-review-button {
+    min-width:59px;
+    min-height:26px;
+    padding:0 5px;
+    font-size:7px;
+  }
+}
