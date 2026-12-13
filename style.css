@@ -1084,13 +1084,13 @@ img{display:block;max-width:100%}
     align-self:center;
   }
 
-  .site-header > .language-toggle {
+  .site-header .language-toggle {
     grid-area:language;
     justify-self:center;
     align-self:center;
   }
 
-  .site-header > .nav-toggle {
+  .site-header .nav-toggle {
     grid-area:menu;
     display:inline-grid;
     place-items:center;
@@ -1183,8 +1183,8 @@ img{display:block;max-width:100%}
   .site-header .brand-name-lockup .brand-senses { font-size:.82em;letter-spacing:.055em; }
   .site-header .brand-name-lockup small { font-size:4.5px;letter-spacing:.045em; }
   .site-header .theme-picker>summary { width:25px;height:25px; }
-  .site-header > .language-toggle { min-width:34px;height:27px;padding-inline:3px;font-size:7px; }
-  .site-header > .nav-toggle { width:26px;height:26px; }
+  .site-header .language-toggle { min-width:34px;height:27px;padding-inline:3px;font-size:7px; }
+  .site-header .nav-toggle { width:26px;height:26px; }
   .site-header .header-social-actions { gap:4px; }
   .site-header .header-social-actions .header-icon { width:25px;height:25px;flex-basis:25px; }
   .site-header .header-social-actions .header-review-button { min-width:56px;min-height:25px;padding-inline:5px;font-size:6.5px; }
