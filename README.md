@@ -24,8 +24,8 @@ Open `http://localhost:5500`. Python's `py` launcher is not required; use `pytho
 ## Menu content and preservation
 
 - `menu-data.js` — source of truth for every category, English/Telugu name, printed price, food type and special/spicy marker.
-- The currently supplied printed-menu photos yield 246 separately listed menu rows across 31 categories.
-- The original printed category sequence is preserved, including the two separate Non-Veg Curries sections.
+- The menu currently contains 251 listed rows across 32 categories: 246 rows from the supplied printed menu and five additional Bhimavaram Rajula Chitti Muthyalu Pulao Specials supplied by the restaurant.
+- The original printed category sequence is preserved, including the two separate Non-Veg Curries sections. The new pulao category is placed immediately after Traditional South Indian Items and before Rice Items.
 - Prices are displayed as transcribed. A dash (—) remains unpriced; no estimate is inserted.
 - Dish/category names and prices should be confirmed by the restaurant before production use.
 

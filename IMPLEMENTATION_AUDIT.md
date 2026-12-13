@@ -1,13 +1,13 @@
 # 7 Senses implementation audit
 
-**Review date:** 8 December 2026  
-**Repository:** `shiva31rama-cell/7-sense-multi-cusine-restaurant`  
+**Review date:** 13 December 2026  
+**Repository:** `shiva31rama-cell/7-senses-multi-cusine-restaurant`  
 **Branch:** `main`  
 **Review type:** source-code and responsive-CSS inspection. A real browser/device rendering pass has not been completed.
 
 ## Scope reviewed
 
-Reviewed the current HTML entry points (`index.html`, `menu.html`, `specials.html`, `review.html`), shared stylesheet, page scripts, language handling, menu dataset references, and asset tree. The printed menu data remains the source of truth and was not changed in this implementation.
+Reviewed the current HTML entry points (`index.html`, `menu.html`, `specials.html`, `review.html`), shared stylesheet, page scripts, language handling, menu dataset references, and asset tree. The menu dataset remains the source of truth. This update adds five restaurant-supplied Chitti Muthyalu Pulao dishes as a new category after Traditional South Indian Items and before Rice Items.
 
 ## Implemented in this pass
 
@@ -27,7 +27,7 @@ Reviewed the current HTML entry points (`index.html`, `menu.html`, `specials.htm
 | Production reports / final production details | Not supplied | Owner-provided report content |
 | Special-dish measures / serving measures | Not supplied | Exact owner-provided measures; do not estimate |
 | Google review destination | Not configured; review CTA remains disabled | Exact official Google Business Profile review URL |
-| Category photography | No category photographs are currently present; 31 filename slots are documented | Approved restaurant/category photographs |
+| Category photography | No category photographs are currently present; 32 filename slots are documented | Approved restaurant/category photographs |
 | Individual dish photography | No individual dish photographs are currently present | Approved, correctly named dish photographs |
 | WhatsApp registration | Header uses the listed mobile number +91 95425 11117 | Confirm this number is WhatsApp-enabled and official |
 

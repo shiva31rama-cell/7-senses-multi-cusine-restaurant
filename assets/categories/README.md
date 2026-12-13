@@ -30,6 +30,7 @@ Recommended image format: WebP. JPEG and PNG are also supported. Preferred crop:
 - `prawn-biryanis.webp` (or `prawn-biryanis.jpg`, `prawn-biryanis.jpeg`, `prawn-biryanis.png`)
 - `crab-biryanis.webp` (or `crab-biryanis.jpg`, `crab-biryanis.jpeg`, `crab-biryanis.png`)
 - `traditional-south-indian.webp` (or `traditional-south-indian.jpg`, `traditional-south-indian.jpeg`, `traditional-south-indian.png`)
+- `bhimavaram-chitti-muthyalu-pulao.webp` (or `bhimavaram-chitti-muthyalu-pulao.jpg`, `bhimavaram-chitti-muthyalu-pulao.jpeg`, `bhimavaram-chitti-muthyalu-pulao.png`)
 - `rice-items.webp` (or `rice-items.jpg`, `rice-items.jpeg`, `rice-items.png`)
 - `desserts.webp` (or `desserts.jpg`, `desserts.jpeg`, `desserts.png`)
 - `fresh-drinks.webp` (or `fresh-drinks.jpg`, `fresh-drinks.jpeg`, `fresh-drinks.png`)

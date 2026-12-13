@@ -48,6 +48,12 @@ window.RESTAURANT_MENU = [
 ['Crab Biryani','క్రాబ్ బిర్యానీ','459','nonveg'],['SP Crab Biryani','స్పెషల్ క్రాబ్ బిర్యానీ','489','nonveg']]},
 {id:'traditional-south-indian',en:'Traditional South Indian Items',te:'ట్రెడిషనల్ సౌత్ ఇండియన్ ఐటమ్స్',items:[
 ['Bhimavaram Royyala Vepudu','భీమవరం రొయ్యల వేపుడు','419','nonveg'],['Guntur Kodi Vepudu','గుంటూరు కోడి వేపుడు','380','nonveg','spicy'],['Rayalaseema Ragi Sangati Natukodi Curry','రాయలసీమ రాగి సంగటి నాటుకోడి కర్రీ','520','nonveg'],['Nellore Chepala Pulusu (Koramenu)','నెల్లూరు చేపల పులుసు (కొర్రమేను)','380','nonveg','spicy'],['Konaseema Pachiroyyalu Mamidikaya Curry','కోనసీమ పచ్చిరొయ్యలు మామిడికాయ కర్రీ','419','nonveg'],['Pachi Royyalu Kodi Guddu Iguru','పచ్చి రొయ్యలు కోడిగుడ్డు ఇగురు','419','nonveg']]},
+{id:'bhimavaram-chitti-muthyalu-pulao',en:'Bhimavaram Rajula Chitti Muthyalu Pulao Specials',te:'భీమవరం రాజుల చిట్టి ముత్యాల పులావ్ స్పెషల్స్',items:[
+['Chitti Muthyalu Chicken Pulao','చిట్టి ముత్యాల చికెన్ పులావ్','390','nonveg'],
+['Pachimirchi Kodi Chitti Muthyalu Pulao 🌶️','పచ్చిమిర్చి కోడి చిట్టి ముత్యాల పులావ్','420','nonveg','spicy'],
+['Prawns Chitti Muthyalu Pulao','రొయ్యల చిట్టి ముత్యాల పులావ్','500','nonveg'],
+['Mixed Chitti Muthyalu Pulao','మిక్స్‌డ్ చిట్టి ముత్యాల పులావ్','560','nonveg'],
+['Mutton Chitti Muthyalu Pulao','మటన్ చిట్టి ముత్యాల పులావ్','580','nonveg']]},
 {id:'rice-items',en:'Rice Items',te:'రైస్ ఐటమ్స్',items:[
 ['Sambar Rice','సాంబార్ రైస్','249','veg'],['Chicken Sambar Rice','చికెన్ సాంబార్ రైస్','280','nonveg'],['Chicken Majjiga Pulusu','చికెన్ మజ్జిగ పులుసు','249','nonveg'],['Jeera Rice','జీరా రైస్','199','veg'],['Dal Kichidi','దాల్ ఖిచిడీ','240','veg'],['Curd Rice','కర్డ్ రైస్','130','veg'],['Kashmiri Curd Rice','కాశ్మీరి కర్డ్ రైస్','199','veg'],['Plain Rice','ప్లెయిన్ రైస్','99','veg']]},
 {id:'desserts',en:'Desserts',te:'డెజర్ట్స్',items:[
