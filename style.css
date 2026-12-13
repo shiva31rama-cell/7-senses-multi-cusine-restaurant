@@ -924,3 +924,13 @@ img{display:block;max-width:100%}
   .brand-name-lockup .brand-senses { letter-spacing:.065em; }
   .brand-name-lockup small { font-size:4.8px;letter-spacing:.05em; }
 }
+
+/* Owner's final wordmark alignment: raise only the gold 7 and tighten the descriptor gap. */
+.brand-name-lockup .brand-seven,
+.menu-brand-tag .brand-seven {
+  transform: translateY(-0.12em);
+}
+.brand-name-lockup small,
+.menu-brand-tag small {
+  margin-top: 0;
+}
