@@ -1345,3 +1345,21 @@ img{display:block;max-width:100%}
 @media(prefers-reduced-motion:reduce) {
   .menu-item { transition:none; }
 }
+
+/* Lining figure for the numeral in inline brand headings.
+   This keeps the 7 on the same baseline as adjacent capital letters without
+   changing the deliberately raised gold 7 used in the logo wordmark. */
+.inline-brand-seven {
+  display:inline;
+  font-family:inherit;
+  font-size:1em;
+  font-style:normal;
+  font-weight:inherit;
+  line-height:inherit;
+  vertical-align:baseline;
+  font-variant-numeric:lining-nums;
+  font-feature-settings:"lnum" 1, "onum" 0;
+  position:static;
+  top:auto;
+  transform:none;
+}
