@@ -102,3 +102,7 @@ See [IMPLEMENTATION_AUDIT.md](IMPLEMENTATION_AUDIT.md) for the code-review findi
 - This exact uploaded PNG is referenced by the header, homepage hero, menu heading, signature dishes page, review page, footer and dish-detail popup.
 - The favicon now references the PNG file.
 - The uploaded artwork itself is not edited. CSS applies a circular crop for emblem placements; the separate `7 SENSES` wordmark and `MULTI CUISINE RESTAURANT` descriptor remain HTML text.
+
+## Interview walkthrough
+
+For the menu data flow, customer journey, language/theme behavior, file responsibilities and interview questions, see [docs/INTERVIEW_GUIDE.md](docs/INTERVIEW_GUIDE.md).
